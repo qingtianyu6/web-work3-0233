@@ -1,0 +1,148 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <style>
+    .page {
+      display: inline-block;
+      background-color: #E6F3FF;
+      box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+      text-align: left;
+      max-width: 720px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 20px;
+      background: #E6F3FF;
+      color: #253747;
+      text-align: center;
+      font: 16px/1.75 "Microsoft YaHei", "PingFang SC", sans-serif;
+    }
+    body > .page { width: 100%; overflow: hidden; border: 1px solid #b6cbdc; border-radius: 15px; }
+    h1, h2, h3, h4, h5, h6 {
+      margin: 0;
+      color: #152d42;
+      font-family: "Noto Serif SC", "Songti SC", SimSun, serif;
+      line-height: 1.26;
+      font-weight: 700;
+    }
+    h1 { font-size: clamp(2.4rem, 7vw, 3.45rem); letter-spacing: .04em; }
+    h2, h3 { font-size: 1.65rem; }
+    p { margin: 10px 0 0; }
+    p::first-letter { font-weight: 700; color: #345e7c; }
+    div::first-line { color: #2c4e69; }
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      align-items: center;
+      gap: 24px;
+      padding: 30px 32px;
+      background: linear-gradient(120deg, #f7fbff, #d6e8f7);
+      border-bottom: 1px solid #c0d4e5;
+    }
+    .subtitle { margin-top: 16px; font: italic 1.16rem/1.4 Georgia, serif; color: #3d5c72; }
+    .hero-image {
+      min-height: 238px;
+      background: #bdcbd5 url("assets/handmade-book-cover.webp") center / cover no-repeat;
+      border: 5px solid #f8fbff;
+      border-radius: 5px 32px 5px 5px;
+      box-shadow: 0 8px 18px #263c502a;
+    }
+    .section { margin: 0 32px; padding: 23px 0; border-bottom: 1px solid #bed3e4; }
+    p#intro {
+      padding: 8px 13px;
+      border-left: 3px solid #527da0;
+      border-radius: 0 5px 5px 0;
+      background: #d5e7f6;
+      color: #244a67;
+      font-weight: 700;
+    }
+    table {
+      width: 100%;
+      margin-top: 14px;
+      overflow: hidden;
+      border-spacing: 0;
+      border: 1px solid #b9d0e2;
+      border-radius: 8px;
+      background: #f8fbfe;
+    }
+    th, td { padding: 8px 13px; vertical-align: top; }
+    th { background: #ccdfef; color: #1f405a; }
+    tr + tr td { border-top: 1px solid #d9e5ef; }
+    tr:nth-child(odd) td { background: #edf5fc; }
+    a:link { color: #215c85; }
+    a:visited { color: #554a73; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:active { opacity: .75; }
+    a:focus-visible { outline: 2px solid #215c85; outline-offset: 3px; }
+    div table a { font-weight: 700; text-underline-offset: 3px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .links a { padding: 7px 15px; border: 1px solid; border-radius: 5px; font-weight: 700; text-decoration: none; }
+    a.red { background: #faf1ee; color: #8b3834; border-color: #d9b8b2; }
+    a.blue { background: #294e6c; color: #fff; border-color: #294e6c; }
+    .links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .notice { margin: 22px 32px 29px; padding: 15px 18px; background: #f7fbff; border: 1px dashed #94b3cc; border-radius: 7px; }
+    .notice::first-line { font-weight: 700; font-size: 1.14rem; }
+    .notice p { margin-top: 5px; }
+    .notice p:target { background: #deedfa; }
+
+    /* 适配手机浏览器的默认布局视口，同时遵守题目的标签范围。 */
+    @media (max-device-width: 560px) and (min-width: 800px) {
+      body { zoom: 2.5; }
+    }
+
+    @media (max-width: 560px), (max-device-width: 560px) {
+      body { padding: 12px; }
+      .hero { grid-template-columns: 1fr; gap: 17px; padding: 22px 19px; }
+      .hero-image { min-height: 0; aspect-ratio: 1.62; }
+      .subtitle { margin-top: 9px; }
+      .section { margin-inline: 18px; padding-block: 20px; }
+      .notice { margin: 17px 18px 21px; padding-inline: 12px; }
+      th, td { padding: 7px 8px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="hero">
+      <div>
+        <h1>手工书皮<br>制作工作坊</h1>
+        <p class="subtitle" lang="en">Handmade Book Cover</p>
+      </div>
+      <div class="hero-image" role="img" aria-label="自然光下，浅蓝色布面手工书与装帧工具放在工作台上"></div>
+    </div>
+
+    <div class="section">
+      <h2 id="intro">活动介绍</h2>
+      <p>选一块喜欢的书布，给常用的笔记本做一张新封面。从量书脊到压平折角，带走一本亲手包好的书。</p>
+      <p>现场示范 bookbinding craft 的基本步骤，再分组练习裁切、包角和压边。第一次做装帧也能跟上。</p>
+      <p id="intro">请自带一本 A5 左右的笔记本，现场提供装帧材料和公用工具。</p>
+    </div>
+
+    <div class="section">
+      <h3>活动报名信息</h3>
+      <table aria-label="手工书皮工作坊报名材料信息">
+        <tr><th scope="col">材料名称</th><th scope="col">每人用量</th><th scope="col">使用环节</th></tr>
+        <tr><td><a href="#cloth">棉麻装帧布</a></td><td>1 张</td><td>裁切、包覆封面</td></tr>
+        <tr><td><a href="#paper">米白卡纸</a></td><td>2 张</td><td>贴内衬、遮盖包边</td></tr>
+        <tr><td><a href="#glue">水性装帧胶</a></td><td>按需取用</td><td>粘合、压平固定</td></tr>
+      </table>
+    </div>
+
+    <div class="section">
+      <div class="links">
+        <a class="red" href="https://qingtianyu6.github.io/guzheng-club-work2-0233/wu-0233-work2.html#gallery">查看往期活动照片</a>
+        <a class="blue" href="https://qingtianyu6.github.io/guzheng-club-work2-0233/wu-0233-work2.html#signup">在线咨询活动详情</a>
+      </div>
+    </div>
+
+    <div class="notice">
+      底部公告<br>
+      <p id="cloth">书布先留出约两厘米包边。<br>裁切前请先在布背面标记尺寸。</p>
+      <p id="paper">内衬卡纸比封面略小，试贴合适后再上胶。</p>
+      <p id="glue">装帧胶薄涂即可。完成后夹上干净纸页，平压晾干。</p>
+    </div>
+  </div>
+</body>
+</html>
